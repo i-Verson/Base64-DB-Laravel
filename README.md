@@ -22,6 +22,7 @@ These credentials are then saved to the `.env` file.
 ### 2. Base64 Encoding
 After submission, each value is encoded using Base64 before being written to `.env`.  
 Example:
+
     ```env
     DB_HOST=c2VydmVyX25hbWU=
     DB_PORT=NTYwMA==
